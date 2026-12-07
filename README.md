@@ -84,11 +84,11 @@ Everything profiled for Bloom Credit is published on APIs.io rather than in this
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/bloom-credit/](https://apis.io/graphqls/bloom-credit/bloom-credit-graphql/)
+- [Bloom Credit Webhooks](https://apis.io/asyncapis/bloom-credit/bloom-credit-webhooks/)
 
 #### Agentic access (1)
 
@@ -96,14 +96,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bloom Credit Agentic Access](https://apis.io/agentic-access/bloom-credit/bloom-credit-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Consumer](https://apis.io/schemas/bloom-credit/bloom-credit-consumer/)
+- [CreateConsumerRequest](https://apis.io/schemas/bloom-credit/bloom-credit-create-consumer-request/)
+- [CreditReportResponse](https://apis.io/schemas/bloom-credit/bloom-credit-credit-report-response/)
 - [CreditScore](https://apis.io/schemas/bloom-credit/bloom-credit-credit-score/)
+- [CreditScoreResponse](https://apis.io/schemas/bloom-credit/bloom-credit-credit-score-response/)
+- [MonitoringEnrollRequest](https://apis.io/schemas/bloom-credit/bloom-credit-monitoring-enroll-request/)
 - [MonitoringEnrollment](https://apis.io/schemas/bloom-credit/bloom-credit-monitoring-enrollment/)
 - [TradeLine](https://apis.io/schemas/bloom-credit/bloom-credit-trade-line/)
+- [TradeLinesResponse](https://apis.io/schemas/bloom-credit/bloom-credit-trade-lines-response/)
 
 #### JSON Structure (4)
 
@@ -150,11 +155,12 @@ Postman and Open Collection request collections.
 - [Bloom Credit Consumers Monitoring API](https://apis.io/collections/bloom-credit/postman-bloom-credit-monitoring-api/)
 - [Bloom Credit Consumers Trade Lines API](https://apis.io/collections/bloom-credit/postman-bloom-credit-trade-lines-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Bloom Credit — jsonschema rules](https://apis.io/rules/bloom-credit/bloom-credit-jsonschema-spectral-rules/)
+- [Bloom Credit API Rules](https://apis.io/rules/bloom-credit/bloom-credit-rules/)
 - [Bloom Credit API Rules](https://apis.io/rules/bloom-credit/bloom-credit-spectral-rules/)
 
 #### Security (2)
@@ -187,16 +193,19 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://bloomcredit.io/)
-- [Documentation](https://bloomcredit.io/)
-- [Getting started](https://bloomcredit.io/)
+- [Documentation](https://developers.bloomcredit.io/)
+- [Getting started](https://developers.bloomcredit.io/getting-started/readme)
+- [API reference](https://developers.bloomcredit.io/reference)
+- [Changelog](https://developers.bloomcredit.io/changelog)
 - [Blog](https://bloomcredit.io/feed/)
-- [Terms of service](https://bloomcredit.io/terms)
+- [Trust centre](https://trust.bloomcredit.io/)
+- [Terms of service](https://bloomcredit.io/tos/)
 - [Privacy policy](https://bloomcredit.io/privacy)
 - [GitHub](https://github.com/bloomcredit)
 
 ## API Evangelist rating
 
-**Kin Score 29.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.1** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -207,7 +216,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 44.0 |
 | Access clarity | 18.4 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 24.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -230,6 +239,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
 
