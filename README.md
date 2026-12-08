@@ -205,18 +205,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.1** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 29.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 69.6 |
-| Contract quality | 19.7 |
+| Contract quality | 23.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 44.0 |
-| Access clarity | 18.4 |
+| Access clarity | 19.1 |
 
-**Agent readiness 24.6** — agent-aware
+**Agent readiness 24.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -241,8 +241,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/bloom-credit/](https://apis.io/providers/bloom-credit/).
 
